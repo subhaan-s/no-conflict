@@ -1,4 +1,4 @@
-# SameLine
+# NoConflict
 
 A real-time collaborative code editor. Multiple users open the same document URL
 and type simultaneously. Their edits merge conflict-free using a custom CRDT engine
